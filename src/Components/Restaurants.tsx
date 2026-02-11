@@ -1,6 +1,4 @@
-import React from 'react';
 import './Restaurants.css';
-
 const Restaurants = () => {
   const categories = [
     { 

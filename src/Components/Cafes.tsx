@@ -1,4 +1,3 @@
-import React from 'react';
 import './Cafes.css';
 
 const Cafes = () => {
